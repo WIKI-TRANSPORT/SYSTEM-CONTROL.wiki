@@ -1,0 +1,1 @@
+We want to help to describe the way to drive the MOTOR BLAC for Brusless AC. Some good inspiration are found in the drone business to have an control independent for each motor and a PCB board that communicated in PWM to the ESC for the speed of the rotation and the sence
